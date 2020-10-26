@@ -13,6 +13,6 @@ A game that assigns different DnD alignments to the subscribed users. Let your f
 #### Setup requirements
 - You need to setup `good`, `evil`, `lawful`, `chaotic` emojis in your own server
 - You need to setup the DnD alignment roles in your own server
-- Postgres database table
+- Postgres database
 
 **ENJOY AND HAVE FUN EVERYONE!!**
